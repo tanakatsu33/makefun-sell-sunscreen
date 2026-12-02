@@ -1,0 +1,5 @@
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/tanakatsu33/makefun-sell-sunscreen/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/tanakatsu33/makefun-sell-sunscreen/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+
+This repo holds a one-line entry that sells sunscreen to a vampire by framing the sun as an undefeated champion and the sunscreen as the only rematch on the schedule.
